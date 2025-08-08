@@ -1,0 +1,500 @@
+{
+    "name": "Montreal ⇌ Sept-Îles",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "Montreal",
+            "destinationTerminalId": "Quebec",
+            "scheduledDepartureTime": "2023-04-20T15:18:00Z",
+            "scheduledArrivalTime": "2023-04-20T16:01:00Z",
+            "payloadInKg": 622.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYUL",
+                    "endWaypointId": "CATOG",
+                    "distanceInKm": 83.34,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.34909,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CATOG",
+                    "endWaypointId": "CYQB",
+                    "distanceInKm": 150.012,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.86207,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Quebec",
+            "destinationTerminalId": "Gaspe",
+            "scheduledDepartureTime": "2023-04-20T16:58:00Z",
+            "scheduledArrivalTime": "2023-04-20T18:26:00Z",
+            "payloadInKg": 507.0,
+            "originTaxi": {
+                "durationInMin": 9.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 4.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYQB",
+                    "endWaypointId": "YRI",
+                    "distanceInKm": 172.236,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.38253,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YRI",
+                    "endWaypointId": "CYGP",
+                    "distanceInKm": 403.736,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.44438,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Gaspe",
+            "destinationTerminalId": "Iles-de-la-Madeleine",
+            "scheduledDepartureTime": "2023-04-20T18:30:00Z",
+            "scheduledArrivalTime": "2023-04-20T19:17:00Z",
+            "payloadInKg": 507.0,
+            "originTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 8.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYGP",
+                    "endWaypointId": "OLESU (1)",
+                    "distanceInKm": 109.268,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.57131,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OLESU (1)",
+                    "endWaypointId": "CYGR",
+                    "distanceInKm": 138.9,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.02328,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Iles-de-la-Madeleine",
+            "destinationTerminalId": "Bonaventure",
+            "scheduledDepartureTime": "2023-04-20T20:15:00Z",
+            "scheduledArrivalTime": "2023-04-20T21:09:00Z",
+            "payloadInKg": 507.0,
+            "originTaxi": {
+                "durationInMin": 9.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYGR",
+                    "endWaypointId": "OLESU (2)",
+                    "distanceInKm": 138.9,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.37503,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OLESU (2)",
+                    "endWaypointId": "CYVB",
+                    "distanceInKm": 162.976,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.02449,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Bonaventure",
+            "destinationTerminalId": "Quebec",
+            "scheduledDepartureTime": "2023-04-20T21:45:00Z",
+            "scheduledArrivalTime": "2023-04-20T23:05:00Z",
+            "payloadInKg": 679.0,
+            "originTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYVB",
+                    "endWaypointId": "MILLS",
+                    "distanceInKm": 177.792,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.38,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MILLS",
+                    "endWaypointId": "IMAMA",
+                    "distanceInKm": 57.412,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.76041,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "IMAMA",
+                    "endWaypointId": "PQI",
+                    "distanceInKm": 24.076,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.10279,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PQI",
+                    "endWaypointId": "JURDO",
+                    "distanceInKm": 5.556,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.19547,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "JURDO",
+                    "endWaypointId": "LABRE",
+                    "distanceInKm": 133.344,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.02941,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LABRE",
+                    "endWaypointId": "CYQB",
+                    "distanceInKm": 109.268,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.04466,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Quebec",
+            "destinationTerminalId": "Sept-Iles",
+            "scheduledDepartureTime": "2023-04-20T23:30:00Z",
+            "scheduledArrivalTime": "2023-04-21T00:50:00Z",
+            "payloadInKg": 406.0,
+            "originTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 4.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYQB",
+                    "endWaypointId": "ML",
+                    "distanceInKm": 122.232,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.38229,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ML",
+                    "endWaypointId": "YBC",
+                    "distanceInKm": 227.796,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.17632,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YBC",
+                    "endWaypointId": "CYZV",
+                    "distanceInKm": 185.2,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0172,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "Gaspe": {
+            "city": "Gaspe",
+            "name": "YGP",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        },
+        "Quebec": {
+            "city": "Quebec",
+            "name": "YQB",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0533
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        },
+        "Bonaventure": {
+            "city": "Bonaventure",
+            "name": "YVB",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.25
+                }
+            ]
+        },
+        "Iles-de-la-Madeleine": {
+            "city": "Iles-de-la-Madeleine",
+            "name": "YGR",
+            "timeZoneId": "America/Halifax",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.25
+                }
+            ]
+        },
+        "Montreal": {
+            "city": "Montreal",
+            "name": "YUL",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0533
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        },
+        "Sept-Iles": {
+            "city": "Sept-Iles",
+            "name": "YZV",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "CATOG": {
+            "name": "CATOG",
+            "type": "FIX",
+            "altitudeInKm": 4.877,
+            "latitudeInDegree": 45.9172,
+            "longitudeInDegree": -72.8838
+        },
+        "LABRE": {
+            "name": "LABRE",
+            "type": "FIX",
+            "altitudeInKm": 3.901,
+            "latitudeInDegree": 46.7519,
+            "longitudeInDegree": -69.9355
+        },
+        "CYUL": {
+            "name": "CYUL",
+            "type": "APT",
+            "latitudeInDegree": 45.4675,
+            "longitudeInDegree": -73.7438
+        },
+        "MILLS": {
+            "name": "MILLS",
+            "type": "FIX",
+            "altitudeInKm": 10.485,
+            "latitudeInDegree": 46.8736,
+            "longitudeInDegree": -67.0483
+        },
+        "JURDO": {
+            "name": "JURDO",
+            "type": "FIX",
+            "altitudeInKm": 8.626,
+            "latitudeInDegree": 46.7738,
+            "longitudeInDegree": -68.1746
+        },
+        "CYGP": {
+            "name": "CYGP",
+            "type": "APT",
+            "latitudeInDegree": 48.7753,
+            "longitudeInDegree": -64.4786
+        },
+        "YRI": {
+            "name": "YRI",
+            "type": "VOR",
+            "altitudeInKm": 10.18,
+            "latitudeInDegree": 47.7565,
+            "longitudeInDegree": -69.5887
+        },
+        "CYVB": {
+            "name": "CYVB",
+            "type": "APT",
+            "latitudeInDegree": 48.0711,
+            "longitudeInDegree": -65.4602
+        },
+        "YBC": {
+            "name": "YBC",
+            "type": "VOR",
+            "altitudeInKm": 6.523,
+            "latitudeInDegree": 49.134,
+            "longitudeInDegree": -68.222
+        },
+        "OLESU (2)": {
+            "name": "OLESU (2)",
+            "type": "FIX",
+            "altitudeInKm": 5.761,
+            "latitudeInDegree": 48.1973,
+            "longitudeInDegree": -63.2564
+        },
+        "ML": {
+            "name": "ML",
+            "type": "NDB",
+            "altitudeInKm": 7.224,
+            "latitudeInDegree": 47.6234,
+            "longitudeInDegree": -70.3244
+        },
+        "CYQB": {
+            "name": "CYQB",
+            "type": "APT",
+            "latitudeInDegree": 46.7896,
+            "longitudeInDegree": -71.3926
+        },
+        "OLESU (1)": {
+            "name": "OLESU (1)",
+            "type": "FIX",
+            "altitudeInKm": 4.907,
+            "latitudeInDegree": 48.1973,
+            "longitudeInDegree": -63.2564
+        },
+        "IMAMA": {
+            "name": "IMAMA",
+            "type": "FIX",
+            "altitudeInKm": 9.723,
+            "latitudeInDegree": 46.7383,
+            "longitudeInDegree": -67.7775
+        },
+        "CYZV": {
+            "name": "CYZV",
+            "type": "APT",
+            "latitudeInDegree": 50.2239,
+            "longitudeInDegree": -66.2675
+        },
+        "CYGR": {
+            "name": "CYGR",
+            "type": "APT",
+            "latitudeInDegree": 47.4252,
+            "longitudeInDegree": -61.7771
+        },
+        "PQI": {
+            "name": "PQI",
+            "type": "VOR",
+            "altitudeInKm": 8.839,
+            "latitudeInDegree": 46.7742,
+            "longitudeInDegree": -68.0945
+        }
+    },
+    "currency": "CURRENCY_CAD",
+    "initialState": {
+        "startingTime": "2023-04-20T14:18:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}

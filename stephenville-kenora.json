@@ -1,0 +1,1396 @@
+{
+    "name": "Stephenville ⇌ Kenora",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "Stephenville",
+            "destinationTerminalId": "Quebec",
+            "scheduledDepartureTime": "2024-01-17T10:00:00Z",
+            "scheduledArrivalTime": "2024-01-17T12:20:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYJT",
+                    "endWaypointId": "YJT",
+                    "distanceInKm": 9.26,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.3929,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YJT",
+                    "endWaypointId": "YGP (2)",
+                    "distanceInKm": 420.404,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.3788,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YGP (2)",
+                    "endWaypointId": "YRI (2)",
+                    "distanceInKm": 398.18,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.6579,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YRI (2)",
+                    "endWaypointId": "CYQB",
+                    "distanceInKm": 172.236,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.027,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Quebec",
+            "destinationTerminalId": "BarberField",
+            "scheduledDepartureTime": "2024-01-17T12:50:00Z",
+            "scheduledArrivalTime": "2024-01-17T16:08:00Z",
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYQB",
+                    "endWaypointId": "DICEN",
+                    "distanceInKm": 66.672,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.4274,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DICEN",
+                    "endWaypointId": "LIVBA",
+                    "distanceInKm": 70.752,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.7152,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LIVBA",
+                    "endWaypointId": "VIDGO",
+                    "distanceInKm": 46.3,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIDGO",
+                    "endWaypointId": "UDGAK",
+                    "distanceInKm": 46.3,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "UDGAK",
+                    "endWaypointId": "BEMOG",
+                    "distanceInKm": 37.04,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BEMOG",
+                    "endWaypointId": "YMW",
+                    "distanceInKm": 29.632,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YMW",
+                    "endWaypointId": "BOBRA",
+                    "distanceInKm": 44.448,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BOBRA",
+                    "endWaypointId": "YYB (2)",
+                    "distanceInKm": 62.24,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YYB (2)",
+                    "endWaypointId": "YSB (3)",
+                    "distanceInKm": 57.416,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YSB (3)",
+                    "endWaypointId": "YEL",
+                    "distanceInKm": 72.604,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YEL",
+                    "endWaypointId": "SSM",
+                    "distanceInKm": 67.788,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SSM",
+                    "endWaypointId": "SNARG",
+                    "distanceInKm": 318.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SNARG",
+                    "endWaypointId": "GUUME",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GUUME",
+                    "endWaypointId": "CESNA",
+                    "distanceInKm": 38.892,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CESNA",
+                    "endWaypointId": "RZN",
+                    "distanceInKm": 14.816,
+                    "speedInKmPerHour": 463.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RZN",
+                    "endWaypointId": "LENCK",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LENCK",
+                    "endWaypointId": "GEP",
+                    "distanceInKm": 55.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GEP",
+                    "endWaypointId": "FSD",
+                    "distanceInKm": 216.692,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FSD",
+                    "endWaypointId": "ONL",
+                    "distanceInKm": 101.868,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ONL",
+                    "endWaypointId": "NARLY",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NARLY",
+                    "endWaypointId": "YANKI",
+                    "distanceInKm": 148.16,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YANKI",
+                    "endWaypointId": "BENNZ",
+                    "distanceInKm": 67.048,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BENNZ",
+                    "endWaypointId": "SNY",
+                    "distanceInKm": 53.708,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SNY",
+                    "endWaypointId": "LANDR",
+                    "distanceInKm": 118.528,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LANDR",
+                    "endWaypointId": "DVV",
+                    "distanceInKm": 72.228,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DVV",
+                    "endWaypointId": "DBL",
+                    "distanceInKm": 100.016,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.8067,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DBL",
+                    "endWaypointId": "CO89",
+                    "distanceInKm": 122.232,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0424,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "BarberField",
+            "destinationTerminalId": "Kenora",
+            "scheduledDepartureTime": "2024-01-17T16:30:00Z",
+            "scheduledArrivalTime": "2024-01-17T18:57:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CO89",
+                    "endWaypointId": "RLG (2)",
+                    "distanceInKm": 9.26,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.3929,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RLG (2)",
+                    "endWaypointId": "ALLAN (2)",
+                    "distanceInKm": 90.748,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 6.3626,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ALLAN (2)",
+                    "endWaypointId": "BARGR",
+                    "distanceInKm": 62.968,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BARGR",
+                    "endWaypointId": "CYS",
+                    "distanceInKm": 44.448,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CYS",
+                    "endWaypointId": "VIDEE",
+                    "distanceInKm": 22.224,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIDEE",
+                    "endWaypointId": "ALBIN",
+                    "distanceInKm": 24.076,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ALBIN",
+                    "endWaypointId": "BFF",
+                    "distanceInKm": 81.488,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BFF",
+                    "endWaypointId": "GRN",
+                    "distanceInKm": 146.308,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GRN",
+                    "endWaypointId": "WNDED",
+                    "distanceInKm": 75.932,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "WNDED",
+                    "endWaypointId": "PIR",
+                    "distanceInKm": 161.124,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PIR",
+                    "endWaypointId": "JMS",
+                    "distanceInKm": 303.728,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "JMS",
+                    "endWaypointId": "UNIZY",
+                    "distanceInKm": 94.452,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "UNIZY",
+                    "endWaypointId": "GFK",
+                    "distanceInKm": 62.968,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.3885,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GFK",
+                    "endWaypointId": "EYWUS",
+                    "distanceInKm": 27.78,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.1996,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "EYWUS",
+                    "endWaypointId": "FALPA",
+                    "distanceInKm": 85.192,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0282,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FALPA",
+                    "endWaypointId": "CYQK",
+                    "distanceInKm": 174.088,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0255,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Kenora",
+            "destinationTerminalId": "BarberField",
+            "scheduledDepartureTime": "2024-01-17T19:30:00Z",
+            "scheduledArrivalTime": "2024-01-17T22:20:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYQK",
+                    "endWaypointId": "FALPA (2)",
+                    "distanceInKm": 174.088,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.3768,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FALPA (2)",
+                    "endWaypointId": "EYWUS (2)",
+                    "distanceInKm": 85.192,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 0.2663,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "EYWUS (2)",
+                    "endWaypointId": "GFK",
+                    "distanceInKm": 27.78,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GFK",
+                    "endWaypointId": "UNIZY",
+                    "distanceInKm": 62.968,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "UNIZY",
+                    "endWaypointId": "JMS",
+                    "distanceInKm": 94.452,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "JMS",
+                    "endWaypointId": "PIR",
+                    "distanceInKm": 303.728,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PIR",
+                    "endWaypointId": "WNDED",
+                    "distanceInKm": 161.124,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "WNDED",
+                    "endWaypointId": "GRN",
+                    "distanceInKm": 75.932,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GRN",
+                    "endWaypointId": "BFF",
+                    "distanceInKm": 146.308,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BFF",
+                    "endWaypointId": "ALBIN",
+                    "distanceInKm": 81.488,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ALBIN",
+                    "endWaypointId": "VIDEE",
+                    "distanceInKm": 24.076,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIDEE",
+                    "endWaypointId": "CYS",
+                    "distanceInKm": 22.224,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CYS",
+                    "endWaypointId": "BARGR",
+                    "distanceInKm": 44.448,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BARGR",
+                    "endWaypointId": "ALLAN",
+                    "distanceInKm": 62.968,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.555,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ALLAN",
+                    "endWaypointId": "RLG",
+                    "distanceInKm": 90.748,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0385,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RLG",
+                    "endWaypointId": "CO89",
+                    "distanceInKm": 192.608,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0303,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "BarberField",
+            "destinationTerminalId": "Quebec",
+            "scheduledDepartureTime": "2024-01-17T22:40:00Z",
+            "scheduledArrivalTime": "2024-01-18T01:58:00Z",
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CO89",
+                    "endWaypointId": "DBL (2)",
+                    "distanceInKm": 62.232,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 6.6486,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DBL (2)",
+                    "endWaypointId": "DVV",
+                    "distanceInKm": 100.016,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.955,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DVV",
+                    "endWaypointId": "LANDR",
+                    "distanceInKm": 72.228,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LANDR",
+                    "endWaypointId": "SNY",
+                    "distanceInKm": 78.528,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SNY",
+                    "endWaypointId": "BENNZ",
+                    "distanceInKm": 53.708,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BENNZ",
+                    "endWaypointId": "YANKI",
+                    "distanceInKm": 137.048,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YANKI",
+                    "endWaypointId": "NARLY",
+                    "distanceInKm": 148.16,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NARLY",
+                    "endWaypointId": "ONL",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ONL",
+                    "endWaypointId": "FSD",
+                    "distanceInKm": 101.868,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FSD",
+                    "endWaypointId": "GEP",
+                    "distanceInKm": 216.692,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GEP",
+                    "endWaypointId": "LENCK",
+                    "distanceInKm": 55.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LENCK",
+                    "endWaypointId": "RZN",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RZN",
+                    "endWaypointId": "CESNA",
+                    "distanceInKm": 14.816,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CESNA",
+                    "endWaypointId": "GUUME",
+                    "distanceInKm": 38.892,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GUUME",
+                    "endWaypointId": "SNARG",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SNARG",
+                    "endWaypointId": "SSM",
+                    "distanceInKm": 318.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SSM",
+                    "endWaypointId": "YEL",
+                    "distanceInKm": 67.788,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YEL",
+                    "endWaypointId": "YSB (3)",
+                    "distanceInKm": 82.604,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YSB (3)",
+                    "endWaypointId": "YYB (2)",
+                    "distanceInKm": 107.416,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YYB (2)",
+                    "endWaypointId": "BOBRA",
+                    "distanceInKm": 11.24,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BOBRA",
+                    "endWaypointId": "YMW",
+                    "distanceInKm": 44.448,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YMW",
+                    "endWaypointId": "BEMOG",
+                    "distanceInKm": 29.632,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BEMOG",
+                    "endWaypointId": "UDGAK",
+                    "distanceInKm": 37.04,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "UDGAK",
+                    "endWaypointId": "VIDGO (2)",
+                    "distanceInKm": 46.3,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.9977,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIDGO (2)",
+                    "endWaypointId": "LIVBA (2)",
+                    "distanceInKm": 46.3,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0361,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LIVBA (2)",
+                    "endWaypointId": "DICEN (2)",
+                    "distanceInKm": 70.752,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -4.0665,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DICEN (2)",
+                    "endWaypointId": "CYQB",
+                    "distanceInKm": 66.672,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0419,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Quebec",
+            "destinationTerminalId": "Stephenville",
+            "scheduledDepartureTime": "2024-01-18T02:30:00Z",
+            "scheduledArrivalTime": "2024-01-18T04:50:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYQB",
+                    "endWaypointId": "YRI",
+                    "distanceInKm": 172.236,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.3825,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YRI",
+                    "endWaypointId": "YGP (2)",
+                    "distanceInKm": 398.18,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 0.0702,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YGP (2)",
+                    "endWaypointId": "YJT",
+                    "distanceInKm": 420.404,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.3788,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YJT",
+                    "endWaypointId": "CYJT",
+                    "distanceInKm": 9.26,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -3.3929,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "Quebec": {
+            "city": "Quebec",
+            "name": "YQB",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0533
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        },
+        "Stephenville": {
+            "city": "Stephenville",
+            "name": "CYJT",
+            "timeZoneId": "America/St_Johns",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1408
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.41
+                }
+            ]
+        },
+        "Kenora": {
+            "city": "Kenora",
+            "name": "CYJT",
+            "timeZoneId": "America/Winnipeg",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0976
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.28
+                }
+            ]
+        },
+        "BarberField": {
+            "city": "BarberField",
+            "name": "CO89",
+            "timeZoneId": "America/Denver",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1253
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.44
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "FALPA": {
+            "name": "FALPA",
+            "type": "FIX",
+            "altitudeInKm": 6.157,
+            "latitudeInDegree": 48.655,
+            "longitudeInDegree": -96.0331
+        },
+        "NARLY": {
+            "name": "NARLY",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 42.2353,
+            "longitudeInDegree": -99.211
+        },
+        "UNIZY": {
+            "name": "UNIZY",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.5431,
+            "longitudeInDegree": -97.7974
+        },
+        "DBL (2)": {
+            "name": "DBL (2)",
+            "type": "VOR",
+            "altitudeInKm": 7.254,
+            "latitudeInDegree": 39.4393,
+            "longitudeInDegree": -106.895
+        },
+        "YRI": {
+            "name": "YRI",
+            "type": "VOR",
+            "altitudeInKm": 10.18,
+            "latitudeInDegree": 47.7565,
+            "longitudeInDegree": -69.5887
+        },
+        "ALLAN (2)": {
+            "name": "ALLAN (2)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 40.423,
+            "longitudeInDegree": -105.519
+        },
+        "YEL": {
+            "name": "YEL",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.372,
+            "longitudeInDegree": -82.6287
+        },
+        "YJT": {
+            "name": "YJT",
+            "type": "VOR",
+            "altitudeInKm": 0.549,
+            "latitudeInDegree": 48.5825,
+            "longitudeInDegree": -58.6692
+        },
+        "CO89": {
+            "name": "CO89",
+            "type": "APT",
+            "latitudeInDegree": 38.7742,
+            "longitudeInDegree": -108.045
+        },
+        "CYQB": {
+            "name": "CYQB",
+            "type": "APT",
+            "latitudeInDegree": 46.7896,
+            "longitudeInDegree": -71.3926
+        },
+        "YANKI": {
+            "name": "YANKI",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.5275,
+            "longitudeInDegree": -100.735
+        },
+        "LIVBA (2)": {
+            "name": "LIVBA (2)",
+            "type": "FIX",
+            "altitudeInKm": 7.407,
+            "latitudeInDegree": 46.2381,
+            "longitudeInDegree": -73.9515
+        },
+        "CESNA": {
+            "name": "CESNA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8706,
+            "longitudeInDegree": -92.1831
+        },
+        "FSD": {
+            "name": "FSD",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 43.6495,
+            "longitudeInDegree": -96.7811
+        },
+        "RLG": {
+            "name": "RLG",
+            "type": "VOR",
+            "altitudeInKm": 6.828,
+            "latitudeInDegree": 40.0026,
+            "longitudeInDegree": -106.442
+        },
+        "DICEN (2)": {
+            "name": "DICEN (2)",
+            "type": "FIX",
+            "altitudeInKm": 2.377,
+            "latitudeInDegree": 46.8001,
+            "longitudeInDegree": -72.289
+        },
+        "GEP": {
+            "name": "GEP",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.1457,
+            "longitudeInDegree": -93.3732
+        },
+        "UDGAK": {
+            "name": "UDGAK",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.1052,
+            "longitudeInDegree": -75.0905
+        },
+        "LANDR": {
+            "name": "LANDR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 40.3576,
+            "longitudeInDegree": -104.003
+        },
+        "ONL": {
+            "name": "ONL",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 42.4705,
+            "longitudeInDegree": -98.6869
+        },
+        "RZN": {
+            "name": "RZN",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8204,
+            "longitudeInDegree": -92.3745
+        },
+        "EYWUS": {
+            "name": "EYWUS",
+            "type": "FIX",
+            "altitudeInKm": 9.174,
+            "latitudeInDegree": 48.1342,
+            "longitudeInDegree": -96.895
+        },
+        "BOBRA": {
+            "name": "BOBRA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2412,
+            "longitudeInDegree": -76.5371
+        },
+        "YRI (2)": {
+            "name": "YRI (2)",
+            "type": "VOR",
+            "altitudeInKm": 6.096,
+            "latitudeInDegree": 47.7565,
+            "longitudeInDegree": -69.5887
+        },
+        "FALPA (2)": {
+            "name": "FALPA (2)",
+            "type": "FIX",
+            "altitudeInKm": 10.272,
+            "latitudeInDegree": 48.655,
+            "longitudeInDegree": -96.0331
+        },
+        "CYS": {
+            "name": "CYS",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.211,
+            "longitudeInDegree": -104.773
+        },
+        "LENCK": {
+            "name": "LENCK",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.4988,
+            "longitudeInDegree": -92.8552
+        },
+        "GUUME": {
+            "name": "GUUME",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.9188,
+            "longitudeInDegree": -91.6822
+        },
+        "SSM": {
+            "name": "SSM",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.4121,
+            "longitudeInDegree": -84.3149
+        },
+        "JMS": {
+            "name": "JMS",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.9329,
+            "longitudeInDegree": -98.6788
+        },
+        "EYWUS (2)": {
+            "name": "EYWUS (2)",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 48.1342,
+            "longitudeInDegree": -96.895
+        },
+        "DBL": {
+            "name": "DBL",
+            "type": "VOR",
+            "altitudeInKm": 4.359,
+            "latitudeInDegree": 39.4393,
+            "longitudeInDegree": -106.895
+        },
+        "ALBIN": {
+            "name": "ALBIN",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.4678,
+            "longitudeInDegree": -104.294
+        },
+        "YGP (2)": {
+            "name": "YGP (2)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 48.7631,
+            "longitudeInDegree": -64.4047
+        },
+        "BEMOG": {
+            "name": "BEMOG",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.1507,
+            "longitudeInDegree": -75.5726
+        },
+        "LIVBA": {
+            "name": "LIVBA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2381,
+            "longitudeInDegree": -73.9515
+        },
+        "YMW": {
+            "name": "YMW",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2076,
+            "longitudeInDegree": -75.9563
+        },
+        "ALLAN": {
+            "name": "ALLAN",
+            "type": "FIX",
+            "altitudeInKm": 10.058,
+            "latitudeInDegree": 40.423,
+            "longitudeInDegree": -105.519
+        },
+        "BENNZ": {
+            "name": "BENNZ",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.2244,
+            "longitudeInDegree": -102.343
+        },
+        "SNY": {
+            "name": "SNY",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.0967,
+            "longitudeInDegree": -102.983
+        },
+        "BARGR": {
+            "name": "BARGR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 40.8864,
+            "longitudeInDegree": -105.083
+        },
+        "GFK": {
+            "name": "GFK",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.5431,
+            "longitudeInDegree": -97.7974
+        },
+        "CYJT": {
+            "name": "CYJT",
+            "type": "APT",
+            "latitudeInDegree": 48.5418,
+            "longitudeInDegree": -58.5515
+        },
+        "VIDGO": {
+            "name": "VIDGO",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.046,
+            "longitudeInDegree": -74.4964
+        },
+        "GRN": {
+            "name": "GRN",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 42.8011,
+            "longitudeInDegree": -102.179
+        },
+        "YSB (3)": {
+            "name": "YSB (3)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.6291,
+            "longitudeInDegree": -80.7982
+        },
+        "DVV": {
+            "name": "DVV",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 39.8947,
+            "longitudeInDegree": -104.624
+        },
+        "VIDEE": {
+            "name": "VIDEE",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.3369,
+            "longitudeInDegree": -104.539
+        },
+        "VIDGO (2)": {
+            "name": "VIDGO (2)",
+            "type": "FIX",
+            "altitudeInKm": 9.053,
+            "latitudeInDegree": 46.046,
+            "longitudeInDegree": -74.4964
+        },
+        "PIR": {
+            "name": "PIR",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 44.3945,
+            "longitudeInDegree": -100.163
+        },
+        "CYQK": {
+            "name": "CYQK",
+            "type": "APT",
+            "latitudeInDegree": 49.7883,
+            "longitudeInDegree": -94.3632
+        },
+        "YYB (2)": {
+            "name": "YYB (2)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.3639,
+            "longitudeInDegree": -79.4364
+        },
+        "BFF": {
+            "name": "BFF",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 41.8942,
+            "longitudeInDegree": -103.482
+        },
+        "SNARG": {
+            "name": "SNARG",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.9811,
+            "longitudeInDegree": -91.0378
+        },
+        "RLG (2)": {
+            "name": "RLG (2)",
+            "type": "VOR",
+            "altitudeInKm": 0.549,
+            "latitudeInDegree": 40.0026,
+            "longitudeInDegree": -106.442
+        },
+        "WNDED": {
+            "name": "WNDED",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 43.3206,
+            "longitudeInDegree": -101.539
+        },
+        "DICEN": {
+            "name": "DICEN",
+            "type": "FIX",
+            "altitudeInKm": 3.993,
+            "latitudeInDegree": 46.8001,
+            "longitudeInDegree": -72.289
+        }
+    },
+    "currency": "CURRENCY_CAD",
+    "initialState": {
+        "startingTime": "2024-01-17T09:30:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}

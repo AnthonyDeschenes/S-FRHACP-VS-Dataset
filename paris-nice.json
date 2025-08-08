@@ -1,0 +1,749 @@
+{
+    "name": "Paris ⇌ Nice",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "Paris",
+            "destinationTerminalId": "Nice",
+            "scheduledDepartureTime": "2023-04-22T05:35:00Z",
+            "scheduledArrivalTime": "2023-04-22T07:14:00Z",
+            "payloadInKg": 400.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFPO",
+                    "endWaypointId": "LUREN",
+                    "distanceInKm": 137.048,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.385,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LUREN",
+                    "endWaypointId": "DJL",
+                    "distanceInKm": 120.38,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.218,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DJL",
+                    "endWaypointId": "IBABA",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "IBABA",
+                    "endWaypointId": "LUKID",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LUKID",
+                    "endWaypointId": "DIPIR",
+                    "distanceInKm": 7.408,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DIPIR",
+                    "endWaypointId": "KELUK",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KELUK",
+                    "endWaypointId": "KOVAR",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KOVAR",
+                    "endWaypointId": "PAS",
+                    "distanceInKm": 27.78,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.126,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PAS",
+                    "endWaypointId": "ESAPI",
+                    "distanceInKm": 37.04,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.073,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ESAPI",
+                    "endWaypointId": "PAS30",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.095,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PAS30",
+                    "endWaypointId": "VANAS",
+                    "distanceInKm": 40.744,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.098,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VANAS",
+                    "endWaypointId": "KINES",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.155,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KINES",
+                    "endWaypointId": "LFMN",
+                    "distanceInKm": 188.904,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.023,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Nice",
+            "destinationTerminalId": "Paris",
+            "scheduledDepartureTime": "2023-04-22T07:45:00Z",
+            "scheduledArrivalTime": "2023-04-22T09:21:00Z",
+            "payloadInKg": 800.0,
+            "originTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFMN",
+                    "endWaypointId": "NEDRU",
+                    "distanceInKm": 192.608,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.17,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NEDRU",
+                    "endWaypointId": "LTP",
+                    "distanceInKm": 53.708,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LTP",
+                    "endWaypointId": "RUBLO",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RUBLO",
+                    "endWaypointId": "GIRED",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GIRED",
+                    "endWaypointId": "BARAN",
+                    "distanceInKm": 3.704,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BARAN",
+                    "endWaypointId": "DANBO",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DANBO",
+                    "endWaypointId": "BUSIL",
+                    "distanceInKm": 48.152,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BUSIL",
+                    "endWaypointId": "AMORO",
+                    "distanceInKm": 25.928,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.3358,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AMORO",
+                    "endWaypointId": "PIBAT",
+                    "distanceInKm": 38.892,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0645,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PIBAT",
+                    "endWaypointId": "CACHI",
+                    "distanceInKm": 29.632,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.122,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CACHI",
+                    "endWaypointId": "AVLON",
+                    "distanceInKm": 57.412,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0978,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AVLON",
+                    "endWaypointId": "LFPO",
+                    "distanceInKm": 166.68,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0317,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Paris",
+            "destinationTerminalId": "Nice",
+            "scheduledDepartureTime": "2023-04-22T13:35:00Z",
+            "scheduledArrivalTime": "2023-04-22T15:14:00Z",
+            "payloadInKg": 500.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFPO",
+                    "endWaypointId": "LUREN",
+                    "distanceInKm": 137.048,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.385,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LUREN",
+                    "endWaypointId": "DJL",
+                    "distanceInKm": 120.38,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.218,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DJL",
+                    "endWaypointId": "IBABA",
+                    "distanceInKm": 50.004,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "IBABA",
+                    "endWaypointId": "LUKID",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LUKID",
+                    "endWaypointId": "DIPIR",
+                    "distanceInKm": 7.408,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DIPIR",
+                    "endWaypointId": "KELUK",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KELUK",
+                    "endWaypointId": "KOVAR",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KOVAR",
+                    "endWaypointId": "PAS",
+                    "distanceInKm": 27.78,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.126,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PAS",
+                    "endWaypointId": "ESAPI",
+                    "distanceInKm": 37.04,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.073,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ESAPI",
+                    "endWaypointId": "PAS30",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.095,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PAS30",
+                    "endWaypointId": "VANAS",
+                    "distanceInKm": 40.744,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.098,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VANAS",
+                    "endWaypointId": "KINES",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.155,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KINES",
+                    "endWaypointId": "LFMN",
+                    "distanceInKm": 188.904,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.023,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Nice",
+            "destinationTerminalId": "Paris",
+            "scheduledDepartureTime": "2023-04-22T15:45:00Z",
+            "scheduledArrivalTime": "2023-04-22T17:21:00Z",
+            "payloadInKg": 650.0,
+            "originTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFMN",
+                    "endWaypointId": "NEDRU",
+                    "distanceInKm": 192.608,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.17,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NEDRU",
+                    "endWaypointId": "LTP",
+                    "distanceInKm": 53.708,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LTP",
+                    "endWaypointId": "RUBLO",
+                    "distanceInKm": 12.964,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RUBLO",
+                    "endWaypointId": "GIRED",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GIRED",
+                    "endWaypointId": "BARAN",
+                    "distanceInKm": 3.704,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BARAN",
+                    "endWaypointId": "DANBO",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DANBO",
+                    "endWaypointId": "BUSIL",
+                    "distanceInKm": 48.152,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BUSIL",
+                    "endWaypointId": "AMORO",
+                    "distanceInKm": 25.928,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.3358,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AMORO",
+                    "endWaypointId": "PIBAT",
+                    "distanceInKm": 38.892,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0645,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PIBAT",
+                    "endWaypointId": "CACHI",
+                    "distanceInKm": 29.632,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.122,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CACHI",
+                    "endWaypointId": "AVLON",
+                    "distanceInKm": 57.412,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0978,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AVLON",
+                    "endWaypointId": "LFPO",
+                    "distanceInKm": 166.68,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0317,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "Paris": {
+            "city": "Paris",
+            "name": "ORY",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1397
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.984
+                }
+            ]
+        },
+        "Nice": {
+            "city": "Nice",
+            "name": "NCE",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1397
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.979
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "KELUK": {
+            "name": "KELUK",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.5556,
+            "longitudeInDegree": 5.68556
+        },
+        "IBABA": {
+            "name": "IBABA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.8772,
+            "longitudeInDegree": 5.42083
+        },
+        "LFPO": {
+            "name": "LFPO",
+            "type": "APT",
+            "latitudeInDegree": 48.7263,
+            "longitudeInDegree": 2.36698
+        },
+        "LUREN": {
+            "name": "LUREN",
+            "type": "FIX",
+            "altitudeInKm": 8.108,
+            "latitudeInDegree": 48.0258,
+            "longitudeInDegree": 3.91389
+        },
+        "LFMN": {
+            "name": "LFMN",
+            "type": "APT",
+            "latitudeInDegree": 43.6584,
+            "longitudeInDegree": 7.21576
+        },
+        "RUBLO": {
+            "name": "RUBLO",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.5906,
+            "longitudeInDegree": 5.35028
+        },
+        "PAS30": {
+            "name": "PAS30",
+            "type": "FIX",
+            "altitudeInKm": 8.656,
+            "latitudeInDegree": 45.7622,
+            "longitudeInDegree": 6.42806
+        },
+        "ESAPI": {
+            "name": "ESAPI",
+            "type": "FIX",
+            "altitudeInKm": 9.266,
+            "latitudeInDegree": 45.89,
+            "longitudeInDegree": 6.29028
+        },
+        "VANAS": {
+            "name": "VANAS",
+            "type": "FIX",
+            "altitudeInKm": 7.163,
+            "latitudeInDegree": 45.4572,
+            "longitudeInDegree": 6.74686
+        },
+        "GIRED": {
+            "name": "GIRED",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7261,
+            "longitudeInDegree": 5.23167
+        },
+        "NEDRU": {
+            "name": "NEDRU",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.0758,
+            "longitudeInDegree": 5.81917
+        },
+        "AVLON": {
+            "name": "AVLON",
+            "type": "FIX",
+            "altitudeInKm": 5.913,
+            "latitudeInDegree": 47.56,
+            "longitudeInDegree": 3.81333
+        },
+        "DANBO": {
+            "name": "DANBO",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.9217,
+            "longitudeInDegree": 5.05861
+        },
+        "AMORO": {
+            "name": "AMORO",
+            "type": "FIX",
+            "altitudeInKm": 10.516,
+            "latitudeInDegree": 46.5,
+            "longitudeInDegree": 4.53806
+        },
+        "KOVAR": {
+            "name": "KOVAR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.3919,
+            "longitudeInDegree": 5.81694
+        },
+        "LTP": {
+            "name": "LTP",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.489,
+            "longitudeInDegree": 5.43906
+        },
+        "LUKID": {
+            "name": "LUKID",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.7419,
+            "longitudeInDegree": 5.53444
+        },
+        "PIBAT": {
+            "name": "PIBAT",
+            "type": "FIX",
+            "altitudeInKm": 9.114,
+            "latitudeInDegree": 46.8058,
+            "longitudeInDegree": 4.25917
+        },
+        "DIPIR": {
+            "name": "DIPIR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.6692,
+            "longitudeInDegree": 5.59306
+        },
+        "CACHI": {
+            "name": "CACHI",
+            "type": "FIX",
+            "altitudeInKm": 8.016,
+            "latitudeInDegree": 47.0667,
+            "longitudeInDegree": 4.10667
+        },
+        "BARAN": {
+            "name": "BARAN",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7553,
+            "longitudeInDegree": 5.20583
+        },
+        "BUSIL": {
+            "name": "BUSIL",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2936,
+            "longitudeInDegree": 4.72194
+        },
+        "PAS": {
+            "name": "PAS",
+            "type": "VOR",
+            "altitudeInKm": 10.607,
+            "latitudeInDegree": 46.1637,
+            "longitudeInDegree": 5.99992
+        },
+        "KINES": {
+            "name": "KINES",
+            "type": "FIX",
+            "altitudeInKm": 6.675,
+            "latitudeInDegree": 45.3314,
+            "longitudeInDegree": 6.75528
+        },
+        "DJL": {
+            "name": "DJL",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.2708,
+            "longitudeInDegree": 5.09733
+        }
+    },
+    "currency": "CURRENCY_EURO",
+    "initialState": {
+        "startingTime": "2023-04-22T04:35:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}

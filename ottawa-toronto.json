@@ -1,0 +1,665 @@
+{
+    "name": "Ottawa ⇌ Toronto",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "Ottawa",
+            "destinationTerminalId": "Toronto",
+            "scheduledDepartureTime": "2023-04-20T10:45:00Z",
+            "scheduledArrivalTime": "2023-04-20T11:45:00Z",
+            "payloadInKg": 693.0,
+            "originTaxi": {
+                "durationInMin": 8.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYOW",
+                    "endWaypointId": "SENLU",
+                    "distanceInKm": 185.2,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.80057,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SENLU",
+                    "endWaypointId": "CYTZ",
+                    "distanceInKm": 164.828,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.02294,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Toronto",
+            "destinationTerminalId": "Montreal",
+            "scheduledDepartureTime": "2023-04-20T13:00:00Z",
+            "scheduledArrivalTime": "2023-04-20T14:16:00Z",
+            "payloadInKg": 754.0,
+            "originTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYTZ",
+                    "endWaypointId": "AGNOB (1)",
+                    "distanceInKm": 162.976,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.3928,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AGNOB (1)",
+                    "endWaypointId": "LORKA (1)",
+                    "distanceInKm": 118.528,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.1049,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LORKA (1)",
+                    "endWaypointId": "ADVIK (1)",
+                    "distanceInKm": 120.38,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03006,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ADVIK (1)",
+                    "endWaypointId": "CYUL",
+                    "distanceInKm": 87.044,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0456,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Montreal",
+            "destinationTerminalId": "Halifax",
+            "scheduledDepartureTime": "2023-04-20T14:50:00Z",
+            "scheduledArrivalTime": "2023-04-20T16:37:00Z",
+            "payloadInKg": 759.0,
+            "originTaxi": {
+                "durationInMin": 8.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 8.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYUL",
+                    "endWaypointId": "OMIXI (1)",
+                    "distanceInKm": 83.34,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.41143,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OMIXI (1)",
+                    "endWaypointId": "REVEN (1)",
+                    "distanceInKm": 151.864,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.14951,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "REVEN (1)",
+                    "endWaypointId": "TOPPS",
+                    "distanceInKm": 231.5,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "TOPPS",
+                    "endWaypointId": "CUZWA",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CUZWA",
+                    "endWaypointId": "DUVOK (1)",
+                    "distanceInKm": 174.088,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.88517,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DUVOK (1)",
+                    "endWaypointId": "CYHZ",
+                    "distanceInKm": 138.9,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03605,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Halifax",
+            "destinationTerminalId": "St. John's",
+            "scheduledDepartureTime": "2023-04-20T17:15:00Z",
+            "scheduledArrivalTime": "2023-04-20T19:24:00Z",
+            "payloadInKg": 499.0,
+            "originTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 9.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYHZ",
+                    "endWaypointId": "NOTOP (1)",
+                    "distanceInKm": 133.344,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.6185,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NOTOP (1)",
+                    "endWaypointId": "PERLU (1)",
+                    "distanceInKm": 642.644,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.37222,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PERLU (1)",
+                    "endWaypointId": "CYYT",
+                    "distanceInKm": 103.712,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.02003,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "St. John's",
+            "destinationTerminalId": "Halifax",
+            "scheduledDepartureTime": "2023-04-20T19:35:00Z",
+            "scheduledArrivalTime": "2023-04-20T21:56:00Z",
+            "payloadInKg": 563.0,
+            "originTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYHZ",
+                    "endWaypointId": "PERLU (2)",
+                    "distanceInKm": 103.712,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.38039,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PERLU (2)",
+                    "endWaypointId": "NOTOP (2)",
+                    "distanceInKm": 642.644,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.12767,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NOTOP (2)",
+                    "endWaypointId": "CYYT",
+                    "distanceInKm": 133.344,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0161,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Halifax",
+            "destinationTerminalId": "Montreal",
+            "scheduledDepartureTime": "2023-04-20T22:25:00Z",
+            "scheduledArrivalTime": "2023-04-21T00:23:00Z",
+            "payloadInKg": 629.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYHZ",
+                    "endWaypointId": "DUVOK (2)",
+                    "distanceInKm": 138.9,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.39088,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DUVOK (2)",
+                    "endWaypointId": "CUZWA",
+                    "distanceInKm": 174.088,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 0.80234,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CUZWA",
+                    "endWaypointId": "TOPPS",
+                    "distanceInKm": 20.372,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "TOPPS",
+                    "endWaypointId": "REVEN (2)",
+                    "distanceInKm": 231.5,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.56576,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "REVEN (2)",
+                    "endWaypointId": "OMIXI (2)",
+                    "distanceInKm": 151.864,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03459,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OMIXI (2)",
+                    "endWaypointId": "CYUL",
+                    "distanceInKm": 83.34,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.05267,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Montreal",
+            "destinationTerminalId": "Toronto",
+            "scheduledDepartureTime": "2023-04-21T00:55:00Z",
+            "scheduledArrivalTime": "2023-04-21T02:09:00Z",
+            "payloadInKg": 771.0,
+            "originTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 3.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYUL",
+                    "endWaypointId": "ADVIK (2)",
+                    "distanceInKm": 87.044,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.42665,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ADVIK (2)",
+                    "endWaypointId": "LORKA (2)",
+                    "distanceInKm": 120.38,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.29099,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LORKA (2)",
+                    "endWaypointId": "AGNOB (2)",
+                    "distanceInKm": 118.528,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.04727,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AGNOB (2)",
+                    "endWaypointId": "CYTZ",
+                    "distanceInKm": 162.976,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03503,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "Montreal": {
+            "city": "Montreal",
+            "name": "YUL",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0533
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.16
+                }
+            ]
+        },
+        "Halifax": {
+            "city": "Halifax",
+            "name": "YHZ",
+            "timeZoneId": "America/Halifax",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.114
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.27
+                }
+            ]
+        },
+        "St. John's": {
+            "city": "St. John's",
+            "name": "YYT",
+            "timeZoneId": "America/St_Johns",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.03
+                }
+            ]
+        },
+        "Toronto": {
+            "city": "Toronto",
+            "name": "YTZ",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0976
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.28
+                }
+            ]
+        },
+        "Ottawa": {
+            "city": "Ottawa",
+            "name": "YOW",
+            "timeZoneId": "America/Montreal",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0978
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.28
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "TOPPS": {
+            "name": "TOPPS",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.3402,
+            "longitudeInDegree": -67.7386
+        },
+        "DUVOK (2)": {
+            "name": "DUVOK (2)",
+            "type": "FIX",
+            "altitudeInKm": 8.23,
+            "latitudeInDegree": 44.927,
+            "longitudeInDegree": -65.2866
+        },
+        "CYUL": {
+            "name": "CYUL",
+            "type": "APT",
+            "latitudeInDegree": 45.4675,
+            "longitudeInDegree": -73.7438
+        },
+        "OMIXI (2)": {
+            "name": "OMIXI (2)",
+            "type": "FIX",
+            "altitudeInKm": 2.987,
+            "latitudeInDegree": 45.4322,
+            "longitudeInDegree": -72.6581
+        },
+        "LORKA (2)": {
+            "name": "LORKA (2)",
+            "type": "FIX",
+            "altitudeInKm": 10.028,
+            "latitudeInDegree": 44.7691,
+            "longitudeInDegree": -76.2166
+        },
+        "CYOW": {
+            "name": "CYOW",
+            "type": "APT",
+            "latitudeInDegree": 45.3227,
+            "longitudeInDegree": -75.6718
+        },
+        "LORKA (1)": {
+            "name": "LORKA (1)",
+            "type": "FIX",
+            "altitudeInKm": 7.376,
+            "latitudeInDegree": 44.7691,
+            "longitudeInDegree": -76.2166
+        },
+        "ADVIK (2)": {
+            "name": "ADVIK (2)",
+            "type": "FIX",
+            "altitudeInKm": 5.212,
+            "latitudeInDegree": 45.1344,
+            "longitudeInDegree": -74.7758
+        },
+        "CYTZ": {
+            "name": "CYTZ",
+            "type": "APT",
+            "latitudeInDegree": 43.6288,
+            "longitudeInDegree": -79.3948
+        },
+        "REVEN (1)": {
+            "name": "REVEN (1)",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.5527,
+            "longitudeInDegree": -70.7005
+        },
+        "NOTOP (1)": {
+            "name": "NOTOP (1)",
+            "type": "FIX",
+            "altitudeInKm": 7.833,
+            "latitudeInDegree": 45.4526,
+            "longitudeInDegree": -62.0119
+        },
+        "ADVIK (1)": {
+            "name": "ADVIK (1)",
+            "type": "FIX",
+            "altitudeInKm": 3.109,
+            "latitudeInDegree": 45.1344,
+            "longitudeInDegree": -74.7758
+        },
+        "NOTOP (2)": {
+            "name": "NOTOP (2)",
+            "type": "FIX",
+            "altitudeInKm": 4.694,
+            "latitudeInDegree": 45.4526,
+            "longitudeInDegree": -62.0119
+        },
+        "AGNOB (2)": {
+            "name": "AGNOB (2)",
+            "type": "FIX",
+            "altitudeInKm": 5.791,
+            "latitudeInDegree": 44.2009,
+            "longitudeInDegree": -77.502
+        },
+        "DUVOK (1)": {
+            "name": "DUVOK (1)",
+            "type": "FIX",
+            "altitudeInKm": 4.938,
+            "latitudeInDegree": 44.927,
+            "longitudeInDegree": -65.2866
+        },
+        "PERLU (2)": {
+            "name": "PERLU (2)",
+            "type": "FIX",
+            "altitudeInKm": 6.126,
+            "latitudeInDegree": 47.2901,
+            "longitudeInDegree": -54.0462
+        },
+        "REVEN (2)": {
+            "name": "REVEN (2)",
+            "type": "FIX",
+            "altitudeInKm": 8.382,
+            "latitudeInDegree": 45.5527,
+            "longitudeInDegree": -70.7005
+        },
+        "OMIXI (1)": {
+            "name": "OMIXI (1)",
+            "type": "FIX",
+            "altitudeInKm": 4.968,
+            "latitudeInDegree": 45.4322,
+            "longitudeInDegree": -72.6581
+        },
+        "AGNOB (1)": {
+            "name": "AGNOB (1)",
+            "type": "FIX",
+            "altitudeInKm": 9.662,
+            "latitudeInDegree": 44.2009,
+            "longitudeInDegree": -77.502
+        },
+        "SENLU": {
+            "name": "SENLU",
+            "type": "FIX",
+            "altitudeInKm": 5.822,
+            "latitudeInDegree": 44.325,
+            "longitudeInDegree": -77.5731
+        },
+        "CYHZ": {
+            "name": "CYHZ",
+            "type": "APT",
+            "latitudeInDegree": 45.8825,
+            "longitudeInDegree": -63.5104
+        },
+        "CUZWA": {
+            "name": "CUZWA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.2968,
+            "longitudeInDegree": -67.4662
+        },
+        "PERLU (1)": {
+            "name": "PERLU (1)",
+            "type": "FIX",
+            "altitudeInKm": 3.658,
+            "latitudeInDegree": 47.2901,
+            "longitudeInDegree": -54.0462
+        },
+        "CYYT": {
+            "name": "CYYT",
+            "type": "APT",
+            "latitudeInDegree": 47.6205,
+            "longitudeInDegree": -52.7452
+        }
+    },
+    "currency": "CURRENCY_CAD",
+    "initialState": {
+        "startingTime": "2023-04-20T09:45:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}

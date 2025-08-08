@@ -1,0 +1,672 @@
+{
+    "name": "Toulouse ⇌ Bordeaux",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "Toulouse",
+            "destinationTerminalId": "Lille",
+            "scheduledDepartureTime": "2023-04-20T07:55:00Z",
+            "scheduledArrivalTime": "2023-04-20T09:37:00Z",
+            "payloadInKg": 681.0,
+            "originTaxi": {
+                "durationInMin": 3.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 8.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFBO",
+                    "endWaypointId": "MAKOX",
+                    "distanceInKm": 188.904,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.232,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MAKOX",
+                    "endWaypointId": "LMG",
+                    "distanceInKm": 55.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LMG",
+                    "endWaypointId": "BALAN",
+                    "distanceInKm": 77.784,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BALAN",
+                    "endWaypointId": "SOPIL",
+                    "distanceInKm": 55.56,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SOPIL",
+                    "endWaypointId": "FIR12",
+                    "distanceInKm": 14.816,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FIR12",
+                    "endWaypointId": "AMB",
+                    "distanceInKm": 27.78,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AMB",
+                    "endWaypointId": "VANAD",
+                    "distanceInKm": 46.3,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VANAD",
+                    "endWaypointId": "VADOM",
+                    "distanceInKm": 83.34,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.943,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VADOM",
+                    "endWaypointId": "BAMES",
+                    "distanceInKm": 48.152,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0659,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BAMES",
+                    "endWaypointId": "PODEM",
+                    "distanceInKm": 31.484,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0519,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PODEM",
+                    "endWaypointId": "LFQQ",
+                    "distanceInKm": 181.496,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0293,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Lille",
+            "destinationTerminalId": "Toulouse",
+            "scheduledDepartureTime": "2023-04-20T09:55:00Z",
+            "scheduledArrivalTime": "2023-04-20T11:40:00Z",
+            "payloadInKg": 497.0,
+            "originTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 4.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFQQ",
+                    "endWaypointId": "KOVIN",
+                    "distanceInKm": 118.528,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.2322,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KOVIN",
+                    "endWaypointId": "RESMI",
+                    "distanceInKm": 120.38,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.023,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RESMI",
+                    "endWaypointId": "DEKOD",
+                    "distanceInKm": 31.484,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DEKOD",
+                    "endWaypointId": "DISAK",
+                    "distanceInKm": 16.668,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DISAK",
+                    "endWaypointId": "DEPOM",
+                    "distanceInKm": 90.748,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DEPOM",
+                    "endWaypointId": "DIRMO",
+                    "distanceInKm": 24.076,
+                    "speedInKmPerHour": 777.0,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DIRMO",
+                    "endWaypointId": "GUERE",
+                    "distanceInKm": 100.008,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.2268,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GUERE",
+                    "endWaypointId": "GIRAK",
+                    "distanceInKm": 172.236,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.027,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GIRAK",
+                    "endWaypointId": "LFBO",
+                    "distanceInKm": 118.528,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.017,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Toulouse",
+            "destinationTerminalId": "Bordeaux",
+            "scheduledDepartureTime": "2023-04-20T12:05:00Z",
+            "scheduledArrivalTime": "2023-04-20T12:47:00Z",
+            "payloadInKg": 543.0,
+            "originTaxi": {
+                "durationInMin": 4.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFBO",
+                    "endWaypointId": "RARAK",
+                    "distanceInKm": 68.524,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.4107,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "RARAK",
+                    "endWaypointId": "LFBD",
+                    "distanceInKm": 142.604,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.64,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Bordeaux",
+            "destinationTerminalId": "Marseille",
+            "scheduledDepartureTime": "2023-04-20T17:10:00Z",
+            "scheduledArrivalTime": "2023-04-20T18:24:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 4.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFBD",
+                    "endWaypointId": "LACOU",
+                    "distanceInKm": 140.752,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.371,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "LACOU",
+                    "endWaypointId": "GAI",
+                    "distanceInKm": 81.488,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 1.071,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "GAI",
+                    "endWaypointId": "AMOLO",
+                    "distanceInKm": 61.116,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.056,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "AMOLO",
+                    "endWaypointId": "DEGOL",
+                    "distanceInKm": 22.224,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.04,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "DEGOL",
+                    "endWaypointId": "LFML",
+                    "distanceInKm": 192.608,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Marseille",
+            "destinationTerminalId": "Bordeaux",
+            "scheduledDepartureTime": "2023-04-20T18:50:00Z",
+            "scheduledArrivalTime": "2023-04-20T20:06:00Z",
+            "payloadInKg": 403.0,
+            "originTaxi": {
+                "durationInMin": 6.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "LFML",
+                    "endWaypointId": "FJR",
+                    "distanceInKm": 100.008,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.401,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "FJR",
+                    "endWaypointId": "SOVET",
+                    "distanceInKm": 185.2,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 0.480754,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SOVET",
+                    "endWaypointId": "SECHE",
+                    "distanceInKm": 105.564,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03395,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SECHE",
+                    "endWaypointId": "LFBD",
+                    "distanceInKm": 105.564,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.03395,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "Toulouse": {
+            "city": "Toulouse",
+            "name": "TLS",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1397
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.974
+                }
+            ]
+        },
+        "Bordeaux": {
+            "city": "Bordeaux",
+            "name": "BOD",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1397
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.969
+                }
+            ]
+        },
+        "Marseille": {
+            "city": "Marseille",
+            "name": "MRS",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1397
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.979
+                }
+            ]
+        },
+        "Lille": {
+            "city": "Lille",
+            "name": "LIL",
+            "timeZoneId": "Europe/Paris",
+            "arrivalAdvanceCostPerMinute": 0.17,
+            "arrivalDelayCostPerMinute": 13.42,
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 0.969
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "DEPOM": {
+            "name": "DEPOM",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.3178,
+            "longitudeInDegree": 2.17917
+        },
+        "SECHE": {
+            "name": "SECHE",
+            "type": "FIX",
+            "altitudeInKm": 3.749,
+            "latitudeInDegree": 44.4386,
+            "longitudeInDegree": 0.51528
+        },
+        "PODEM": {
+            "name": "PODEM",
+            "type": "FIX",
+            "altitudeInKm": 6.431,
+            "latitudeInDegree": 49.2614,
+            "longitudeInDegree": 1.55306
+        },
+        "LFQQ": {
+            "name": "LFQQ",
+            "type": "APT",
+            "latitudeInDegree": 50.5663,
+            "longitudeInDegree": 3.09539
+        },
+        "LFBO": {
+            "name": "LFBO",
+            "type": "APT",
+            "latitudeInDegree": 43.629,
+            "longitudeInDegree": 1.36397
+        },
+        "RARAK": {
+            "name": "RARAK",
+            "type": "FIX",
+            "altitudeInKm": 4.084,
+            "latitudeInDegree": 44.0289,
+            "longitudeInDegree": 0.6925
+        },
+        "DEGOL": {
+            "name": "DEGOL",
+            "type": "FIX",
+            "altitudeInKm": 6.828,
+            "latitudeInDegree": 43.7806,
+            "longitudeInDegree": 2.85222
+        },
+        "SOPIL": {
+            "name": "SOPIL",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.0258,
+            "longitudeInDegree": 1.055
+        },
+        "RESMI": {
+            "name": "RESMI",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 48.5686,
+            "longitudeInDegree": 2.19194
+        },
+        "DEKOD": {
+            "name": "DEKOD",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 48.2833,
+            "longitudeInDegree": 2.1
+        },
+        "VADOM": {
+            "name": "VADOM",
+            "type": "FIX",
+            "altitudeInKm": 9.296,
+            "latitudeInDegree": 48.5506,
+            "longitudeInDegree": 1.27083
+        },
+        "LFBD": {
+            "name": "LFBD",
+            "type": "APT",
+            "latitudeInDegree": 44.8287,
+            "longitudeInDegree": 0.71479
+        },
+        "DISAK": {
+            "name": "DISAK",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 48.1333,
+            "longitudeInDegree": 2.13167
+        },
+        "LMG": {
+            "name": "LMG",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8159,
+            "longitudeInDegree": 1.02558
+        },
+        "FJR": {
+            "name": "FJR",
+            "type": "VOR",
+            "altitudeInKm": 5.944,
+            "latitudeInDegree": 43.5784,
+            "longitudeInDegree": 3.97472
+        },
+        "KOVIN": {
+            "name": "KOVIN",
+            "type": "FIX",
+            "altitudeInKm": 7.041,
+            "latitudeInDegree": 49.4858,
+            "longitudeInDegree": 3.10639
+        },
+        "DIRMO": {
+            "name": "DIRMO",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.0892,
+            "longitudeInDegree": 2.19222
+        },
+        "GIRAK": {
+            "name": "GIRAK",
+            "type": "FIX",
+            "altitudeInKm": 4.176,
+            "latitudeInDegree": 44.6478,
+            "longitudeInDegree": 1.81056
+        },
+        "AMB": {
+            "name": "AMB",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.4289,
+            "longitudeInDegree": 1.06444
+        },
+        "BAMES": {
+            "name": "BAMES",
+            "type": "FIX",
+            "altitudeInKm": 7.559,
+            "latitudeInDegree": 48.5506,
+            "longitudeInDegree": 1.27083
+        },
+        "VANAD": {
+            "name": "VANAD",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.8272,
+            "longitudeInDegree": 0.90722
+        },
+        "AMOLO": {
+            "name": "AMOLO",
+            "type": "FIX",
+            "altitudeInKm": 7.62,
+            "latitudeInDegree": 43.8281,
+            "longitudeInDegree": 2.57889
+        },
+        "BALAN": {
+            "name": "BALAN",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.5161,
+            "longitudeInDegree": 1.03333
+        },
+        "GAI": {
+            "name": "GAI",
+            "type": "VOR",
+            "altitudeInKm": 9.815,
+            "latitudeInDegree": 43.9541,
+            "longitudeInDegree": 1.82417
+        },
+        "FIR12": {
+            "name": "FIR12",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.1667,
+            "longitudeInDegree": 1.05833
+        },
+        "GUERE": {
+            "name": "GUERE",
+            "type": "FIX",
+            "altitudeInKm": 10.272,
+            "latitudeInDegree": 46.19,
+            "longitudeInDegree": 2.08944
+        },
+        "MAKOX": {
+            "name": "MAKOX",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.3328,
+            "longitudeInDegree": 1.23806
+        },
+        "LFML": {
+            "name": "LFML",
+            "type": "APT",
+            "latitudeInDegree": 43.4358,
+            "longitudeInDegree": 5.21343
+        },
+        "LACOU": {
+            "name": "LACOU",
+            "type": "FIX",
+            "altitudeInKm": 8.291,
+            "latitudeInDegree": 44.2968,
+            "longitudeInDegree": 0.90439
+        },
+        "SOVET": {
+            "name": "SOVET",
+            "type": "FIX",
+            "altitudeInKm": 7.498,
+            "latitudeInDegree": 44.1389,
+            "longitudeInDegree": 1.78086
+        }
+    },
+    "currency": "CURRENCY_EURO",
+    "initialState": {
+        "startingTime": "2023-04-20T06:55:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}

@@ -1,0 +1,871 @@
+{
+    "name": "St-Johns ⇌ Thompson",
+    "aircraft": {
+        "name": "Cessna S550 Citation II",
+        "battery": {
+            "batteryWeightInKg": 600.0,
+            "chargeCapacityInKwh": 216.0,
+            "minimumChargeInPercent": 10.0,
+            "maximumChargeInPercent": 95.0
+        },
+        "fuelTank": {
+            "fuelCapacityInLitre": 3260.0,
+            "fuelWeightInKgPerLitre": 0.819,
+            "minimumFuelInPercent": 5.0,
+            "averageRefuelingRateInLitrePerMin": 1086.0
+        },
+        "emptyWeightInKg": 3656.0,
+        "maximalSpeedInKmPerHour": 890.0,
+        "maximalPayloadInKg": 800.0,
+        "defaultCruiseSpeedInKmPerHour": 777.84,
+        "defaultCruiseAltitudeInKm": 10.668,
+        "defaultTaxiSpeedInKmPerHour": 20.0
+    },
+    "flights": [
+        {
+            "originTerminalId": "St. John's (2)",
+            "destinationTerminalId": "Halifax",
+            "scheduledDepartureTime": "2024-01-17T10:05:00Z",
+            "scheduledArrivalTime": "2024-01-17T12:16:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 7.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYHZ",
+                    "endWaypointId": "PERLU (2)",
+                    "distanceInKm": 103.712,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.38039,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PERLU (2)",
+                    "endWaypointId": "NOTOP (2)",
+                    "distanceInKm": 642.644,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.12767,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "NOTOP (2)",
+                    "endWaypointId": "CYYT",
+                    "distanceInKm": 133.344,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0161,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Halifax",
+            "destinationTerminalId": "Sudbury",
+            "scheduledDepartureTime": "2024-01-17T12:26:00Z",
+            "scheduledArrivalTime": "2024-01-17T15:02:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYHZ",
+                    "endWaypointId": "KELNO",
+                    "distanceInKm": 59.264,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.4145,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "KELNO",
+                    "endWaypointId": "MOWND",
+                    "distanceInKm": 194.46,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.1004,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MOWND",
+                    "endWaypointId": "VIGDU",
+                    "distanceInKm": 64.82,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIGDU",
+                    "endWaypointId": "CANME",
+                    "distanceInKm": 9.26,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "CANME",
+                    "endWaypointId": "MLT",
+                    "distanceInKm": 70.376,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MLT",
+                    "endWaypointId": "ROCOW",
+                    "distanceInKm": 53.708,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ROCOW",
+                    "endWaypointId": "ZANAK",
+                    "distanceInKm": 35.188,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ZANAK",
+                    "endWaypointId": "MOTOR",
+                    "distanceInKm": 24.076,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MOTOR",
+                    "endWaypointId": "BBYKC",
+                    "distanceInKm": 25.928,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BBYKC",
+                    "endWaypointId": "VLV",
+                    "distanceInKm": 40.744,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VLV",
+                    "endWaypointId": "VLV (2)",
+                    "distanceInKm": 0.926,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VLV (2)",
+                    "endWaypointId": "VIKBU",
+                    "distanceInKm": 92.6,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VIKBU",
+                    "endWaypointId": "SILVI",
+                    "distanceInKm": 25.928,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "SILVI",
+                    "endWaypointId": "OMBRE",
+                    "distanceInKm": 29.632,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OMBRE",
+                    "endWaypointId": "OKOPO",
+                    "distanceInKm": 14.816,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "OKOPO",
+                    "endWaypointId": "MAIRE",
+                    "distanceInKm": 11.112,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "MAIRE",
+                    "endWaypointId": "YUL (2)",
+                    "distanceInKm": 64.82,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YUL (2)",
+                    "endWaypointId": "YMW",
+                    "distanceInKm": 166.68,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YMW",
+                    "endWaypointId": "BOBRA",
+                    "distanceInKm": 44.448,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "BOBRA",
+                    "endWaypointId": "YYB",
+                    "distanceInKm": 222.24,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.7675,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YYB",
+                    "endWaypointId": "CYSB",
+                    "distanceInKm": 107.416,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0314,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Sudbury",
+            "destinationTerminalId": "Diefenbak",
+            "scheduledDepartureTime": "2024-01-17T15:15:00Z",
+            "scheduledArrivalTime": "2024-01-17T18:44:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 10.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYSB",
+                    "endWaypointId": "YLD",
+                    "distanceInKm": 233.352,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.6175,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YLD",
+                    "endWaypointId": "YXZ",
+                    "distanceInKm": 107.416,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YXZ",
+                    "endWaypointId": "YHD",
+                    "distanceInKm": 622.272,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YHD",
+                    "endWaypointId": "YDN",
+                    "distanceInKm": 527.82,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YDN",
+                    "endWaypointId": "CYXE",
+                    "distanceInKm": 474.112,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.289,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Diefenbak",
+            "destinationTerminalId": "Yellowknife",
+            "scheduledDepartureTime": "2024-01-17T19:00:00Z",
+            "scheduledArrivalTime": "2024-01-17T21:38:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYXE",
+                    "endWaypointId": "PA",
+                    "distanceInKm": 129.64,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 3.4039,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PA",
+                    "endWaypointId": "VC",
+                    "distanceInKm": 209.276,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 0.8095,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "VC",
+                    "endWaypointId": "YVC",
+                    "distanceInKm": 7.408,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YVC",
+                    "endWaypointId": "YKJ",
+                    "distanceInKm": 225.944,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YKJ",
+                    "endWaypointId": "PY",
+                    "distanceInKm": 357.436,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "PY",
+                    "endWaypointId": "YSM",
+                    "distanceInKm": 148.16,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -0.0116,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YSM",
+                    "endWaypointId": "ITNOT",
+                    "distanceInKm": 209.276,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.0188,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ITNOT",
+                    "endWaypointId": "CYZF",
+                    "distanceInKm": 90.748,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -2.058,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        },
+        {
+            "originTerminalId": "Yellowknife",
+            "destinationTerminalId": "Thompson",
+            "scheduledDepartureTime": "2024-01-17T22:00:00Z",
+            "scheduledArrivalTime": "2024-01-18T00:16:00Z",
+            "payloadInKg": 740.0,
+            "originTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "destinationTaxi": {
+                "durationInMin": 5.0,
+                "speedInKmPerHour": 20.0,
+                "electricityAllowed": true
+            },
+            "legs": [
+                {
+                    "startWaypointId": "CYZF",
+                    "endWaypointId": "ALSAB",
+                    "distanceInKm": 253.724,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": 2.4076,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "ALSAB",
+                    "endWaypointId": "YSF",
+                    "distanceInKm": 338.916,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "YSF",
+                    "endWaypointId": "EPTIR",
+                    "distanceInKm": 250.02,
+                    "speedInKmPerHour": 777.84,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                },
+                {
+                    "startWaypointId": "EPTIR",
+                    "endWaypointId": "CYTH",
+                    "distanceInKm": 362.992,
+                    "speedInKmPerHour": 463.0,
+                    "angleInDegree": -1.6834,
+                    "electricityAllowed": true,
+                    "fuelAllowed": true
+                }
+            ]
+        }
+    ],
+    "terminals": {
+        "St. John's (2)": {
+            "city": "St. John's (2)",
+            "name": "YYT",
+            "timeZoneId": "America/St_Johns",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0898
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.03
+                }
+            ]
+        },
+        "Halifax": {
+            "city": "Halifax",
+            "name": "YHZ",
+            "timeZoneId": "America/Halifax",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.114
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.27
+                }
+            ]
+        },
+        "Sudbury": {
+            "city": "Sudbury",
+            "name": "CYSB",
+            "timeZoneId": "America/Toronto",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0978
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.26
+                }
+            ]
+        },
+        "Diefenbak": {
+            "city": "Diefenbak",
+            "name": "CYXE",
+            "timeZoneId": "America/Regina",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.0898
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.1
+                }
+            ]
+        },
+        "Yellowknife": {
+            "city": "Yellowknife",
+            "name": "CYZF",
+            "timeZoneId": "America/Yellowknife",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.1234
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.37
+                }
+            ]
+        },
+        "Thompson": {
+            "city": "Thompson",
+            "name": "CYZF",
+            "timeZoneId": "America/Winnipeg ",
+            "arrivalAdvanceCostPerMinute": 0.25,
+            "arrivalDelayCostPerMinute": 20.0,
+            "availableElectricityStations": [
+                {
+                    "type": "Fast (32A)",
+                    "costPerKwh": 0.059
+                }
+            ],
+            "availableFuelStations": [
+                {
+                    "costPerLitre": 1.33
+                }
+            ]
+        }
+    },
+    "waypoints": {
+        "EPTIR": {
+            "name": "EPTIR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 57.9067,
+            "longitudeInDegree": -102.372
+        },
+        "CYTH": {
+            "name": "CYTH",
+            "type": "APT",
+            "latitudeInDegree": 55.8017,
+            "longitudeInDegree": -97.8595
+        },
+        "YSM": {
+            "name": "YSM",
+            "type": "VOR",
+            "altitudeInKm": 10.638,
+            "latitudeInDegree": 60.0201,
+            "longitudeInDegree": -111.969
+        },
+        "YXZ": {
+            "name": "YXZ",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.9507,
+            "longitudeInDegree": -84.8228
+        },
+        "ZANAK": {
+            "name": "ZANAK",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7589,
+            "longitudeInDegree": -69.6569
+        },
+        "YLD": {
+            "name": "YLD",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 47.7562,
+            "longitudeInDegree": -83.41
+        },
+        "YVC": {
+            "name": "YVC",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 55.1583,
+            "longitudeInDegree": -105.267
+        },
+        "MAIRE": {
+            "name": "MAIRE",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7084,
+            "longitudeInDegree": -73.1237
+        },
+        "MOTOR": {
+            "name": "MOTOR",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8048,
+            "longitudeInDegree": -69.9808
+        },
+        "ALSAB": {
+            "name": "ALSAB",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 61.5156,
+            "longitudeInDegree": -110.0
+        },
+        "ROCOW": {
+            "name": "ROCOW",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.6932,
+            "longitudeInDegree": -69.2117
+        },
+        "CYSB": {
+            "name": "CYSB",
+            "type": "APT",
+            "latitudeInDegree": 46.6264,
+            "longitudeInDegree": -80.7981
+        },
+        "MOWND": {
+            "name": "MOWND",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.3767,
+            "longitudeInDegree": -66.6572
+        },
+        "MLT": {
+            "name": "MLT",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.5867,
+            "longitudeInDegree": -68.5155
+        },
+        "YMW": {
+            "name": "YMW",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2076,
+            "longitudeInDegree": -75.9563
+        },
+        "CANME": {
+            "name": "CANME",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.4879,
+            "longitudeInDegree": -67.6213
+        },
+        "BBYKC": {
+            "name": "BBYKC",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8544,
+            "longitudeInDegree": -70.3292
+        },
+        "OMBRE": {
+            "name": "OMBRE",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.746,
+            "longitudeInDegree": -72.7613
+        },
+        "PA": {
+            "name": "PA",
+            "type": "NDB",
+            "altitudeInKm": 7.711,
+            "latitudeInDegree": 53.2181,
+            "longitudeInDegree": -105.795
+        },
+        "YHD": {
+            "name": "YHD",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 49.8644,
+            "longitudeInDegree": -92.8492
+        },
+        "CYXE": {
+            "name": "CYXE",
+            "type": "NDB",
+            "latitudeInDegree": 52.1737,
+            "longitudeInDegree": -106.701
+        },
+        "CYYT": {
+            "name": "CYYT",
+            "type": "APT",
+            "latitudeInDegree": 47.6205,
+            "longitudeInDegree": -52.7452
+        },
+        "VIKBU": {
+            "name": "VIKBU",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.8172,
+            "longitudeInDegree": -72.0417
+        },
+        "VLV": {
+            "name": "VLV",
+            "type": "DME",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.925,
+            "longitudeInDegree": -70.8459
+        },
+        "YKJ": {
+            "name": "YKJ",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 57.1672,
+            "longitudeInDegree": -105.841
+        },
+        "YDN": {
+            "name": "YDN",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 51.1049,
+            "longitudeInDegree": -100.052
+        },
+        "KELNO": {
+            "name": "KELNO",
+            "type": "FIX",
+            "altitudeInKm": 3.536,
+            "latitudeInDegree": 45.1316,
+            "longitudeInDegree": -64.1896
+        },
+        "VC": {
+            "name": "VC",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 55.086,
+            "longitudeInDegree": -105.319
+        },
+        "ITNOT": {
+            "name": "ITNOT",
+            "type": "FIX",
+            "altitudeInKm": 3.261,
+            "latitudeInDegree": 61.722,
+            "longitudeInDegree": -113.641
+        },
+        "YSF": {
+            "name": "YSF",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 59.2551,
+            "longitudeInDegree": -105.832
+        },
+        "NOTOP (2)": {
+            "name": "NOTOP (2)",
+            "type": "FIX",
+            "altitudeInKm": 4.694,
+            "latitudeInDegree": 45.4526,
+            "longitudeInDegree": -62.0119
+        },
+        "VIGDU": {
+            "name": "VIGDU",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.4724,
+            "longitudeInDegree": -67.4839
+        },
+        "YUL (2)": {
+            "name": "YUL (2)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.6157,
+            "longitudeInDegree": -73.9709
+        },
+        "PERLU (2)": {
+            "name": "PERLU (2)",
+            "type": "FIX",
+            "altitudeInKm": 6.126,
+            "latitudeInDegree": 47.2901,
+            "longitudeInDegree": -54.0462
+        },
+        "BOBRA": {
+            "name": "BOBRA",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 46.2412,
+            "longitudeInDegree": -76.5371
+        },
+        "YYB": {
+            "name": "YYB",
+            "type": "VOR",
+            "altitudeInKm": 3.81,
+            "latitudeInDegree": 46.3639,
+            "longitudeInDegree": -79.4364
+        },
+        "VLV (2)": {
+            "name": "VLV (2)",
+            "type": "VOR",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.925,
+            "longitudeInDegree": -70.846
+        },
+        "OKOPO": {
+            "name": "OKOPO",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7255,
+            "longitudeInDegree": -72.961
+        },
+        "CYHZ": {
+            "name": "CYHZ",
+            "type": "APT",
+            "latitudeInDegree": 45.8825,
+            "longitudeInDegree": -63.5104
+        },
+        "PY": {
+            "name": "PY",
+            "type": "NDB",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 58.7616,
+            "longitudeInDegree": -111.108
+        },
+        "CYZF": {
+            "name": "CYZF",
+            "type": "APT",
+            "latitudeInDegree": 62.4656,
+            "longitudeInDegree": -114.441
+        },
+        "SILVI": {
+            "name": "SILVI",
+            "type": "FIX",
+            "altitudeInKm": 10.668,
+            "latitudeInDegree": 45.7842,
+            "longitudeInDegree": -72.3817
+        }
+    },
+    "currency": "CURRENCY_CAD",
+    "initialState": {
+        "startingTime": "2024-01-17T09:50:00Z",
+        "initialChargeInPercent": 10.0,
+        "initialFuelInLitre": 163.0
+    }
+}
